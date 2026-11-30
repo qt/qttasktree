@@ -128,9 +128,9 @@ public:
 */
 
 /*!
-    \fn template <typename ResultType> QThreadFunction<ResultType>::QThreadFunction(QObject *parent = nullptr)
+    \fn template <typename ResultType> QThreadFunction<ResultType>::QThreadFunction()
 
-    Constructs a QThreadFunction with a given \a parent.
+    Constructs a QThreadFunction.
 */
 QThreadFunctionBase::QThreadFunctionBase()
     : d_ptr(new QThreadFunctionBasePrivate)
