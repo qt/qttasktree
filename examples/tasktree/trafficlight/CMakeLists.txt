@@ -28,11 +28,11 @@ set_target_properties(task_tree_trafficlight PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(task_tree_trafficlight PUBLIC
-    Qt::Core
-    Qt::Gui
-    Qt::TaskTree
-    Qt::Widgets
+target_link_libraries(task_tree_trafficlight PRIVATE
+    Qt6::Core
+    Qt6::Gui
+    Qt6::TaskTree
+    Qt6::Widgets
 )
 
 # Resources:

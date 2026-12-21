@@ -28,13 +28,13 @@ set_target_properties(task_tree_imagescaling PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(task_tree_imagescaling PUBLIC
-    Qt::Concurrent
-    Qt::Core
-    Qt::Gui
-    Qt::Network
-    Qt::TaskTree
-    Qt::Widgets
+target_link_libraries(task_tree_imagescaling PRIVATE
+    Qt6::Concurrent
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Network
+    Qt6::TaskTree
+    Qt6::Widgets
 )
 
 install(TARGETS task_tree_imagescaling
